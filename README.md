@@ -1,50 +1,64 @@
-# Welcome to Toushik's GitHub Profile 👋
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/toushik018/toushik018/main/assets/weave-narrow.svg">
+  <img src="https://raw.githubusercontent.com/toushik018/toushik018/main/assets/weave.svg" width="100%" alt="Tayeb Hossain. Software engineer, Bangladesh. GitHub contributions woven as one motif per day.">
+</picture>
 
-I am a passionate full-stack developer with experience in various technologies. I love contributing to open source projects and building innovative applications.
-</a>
+<sub>My GitHub activity, one motif per day. The lattice comes from Jamdani, Bangladesh’s handwoven muslin. <a href="scripts/build.mjs">A script</a> reweaves it nightly.</sub>
 
-## :chart_with_upwards_trend: My GitHub Stats
+I build web products end to end in TypeScript: the interface in React and Next.js, the API in Node and Express, the data in PostgreSQL or MongoDB. Lately that has meant online ordering, payments and tools that take over paperwork.
 
-<p align="center">
-  <img width="60%" src="https://github-readme-streak-stats.herokuapp.com?user=toushik018&theme=react&hide_border=true&background=0D1117&stroke=0D1117&fire=FF1CF7&sideLabels=00F0FF&currStreakNum=FF1CF7&ring=FF1CF7&currStreakLabel=FF1CF7&sideNums=00F0FF" alt="Toushik's GitHub Streak"/>
-</p>
+**[Portfolio](https://tayeb.vercel.app/)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/tayebhossain/)** &nbsp;&nbsp; **[X](https://x.com/Toushiik)**
 
-<p align="center">
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=toushik018&bg_color=0d1117&text_color=ffffff&hide_border=true" alt="Toushik's GitHub TOP LAN"/>
-</p>
+## Recent projects
 
-## :mailbox_with_mail: Connect with Me
+<img align="left" width="154" src="https://raw.githubusercontent.com/toushik018/toushik018/main/assets/project-ordering.svg" alt="">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/tayebhossain/"><img height="50" src="https://github.com/toushik018/toushik018/blob/main/images/icons/Linkedin.png" alt="LinkedIn"/></a>
-  <a href="https://x.com/Toushiik"><img height="50" src="https://github.com/toushik018/toushik018/blob/main/images/icons/twitter.png" alt="Twitter"/></a>
-</p>
+**Restaurant ordering platform**, 2025 to 2026<br>
+Online ordering for a restaurant with several branches. Guests pick a location, choose a pickup time and pay by card or PayPal. I work on the shop and checkout as part of a team.<br>
+<sub>Next.js, TypeScript, TanStack Query, Stripe, PayPal</sub><br>
+<sub>Private repository</sub>
 
-## :computer: Technologies & Tools
+<br clear="left">
 
-<p align="center">
-  <img src="https://github.com/toushik018/toushik018/blob/main/images/icons/HTML.png" alt="HTML" height="40"/>
-  <img src="https://github.com/toushik018/toushik018/blob/main/images/icons/css.png" alt="CSS" height="40"/>
-  <img src="https://github.com/toushik018/toushik018/blob/main/images/icons/JavaScript.png" alt="JavaScript" height="40"/>
-  <img src="https://github.com/toushik018/toushik018/blob/main/images/icons/react.png" alt="React" height="40"/>
-  <img src="https://github.com/toushik018/toushik018/blob/main/images/icons/redux.png" alt="Redux" height="40"/>
-  <img src="https://github.com/toushik018/toushik018/blob/main/images/icons/tailwind.png" alt="Tailwind CSS" height="40"/>
-  <img src="https://github.com/toushik018/toushik018/blob/main/images/icons/firebase.png" alt="Firebase" height="40"/>
-  <img src="https://github.com/toushik018/toushik018/blob/main/images/icons/node.png" alt="Node.js" height="40"/>
-  <img src="https://github.com/toushik018/toushik018/blob/main/images/icons/express.png" alt="Express.js" height="40"/>
-  <img src="https://github.com/toushik018/toushik018/blob/main/images/icons/mongo.png" alt="MongoDB" height="40"/>
-</p>
+<img align="left" width="154" src="https://raw.githubusercontent.com/toushik018/toushik018/main/assets/project-law.svg" alt="">
 
-## :eyes: Current Overview
+**Law Funnel**, 2025<br>
+Turns an unpaid invoice into a German payment reminder. Gemini reads the PDF, the app adds interest and late fees, and you sign on screen before downloading the letter.<br>
+<sub>React, TypeScript, Zustand, Express, MongoDB, Gemini</sub><br>
+[Client code](https://github.com/toushik018/law-funnel-client) and [server code](https://github.com/toushik018/law-funnel-server)
 
-<div align="left">
-<a href="https://app.daily.dev/toushik018"><img align="right" src="https://github.com/toushik018/toushik018/blob/main/images/toushik.png" width="200" alt="Toushik's Dev Card"/></a>
-</div>
+<br clear="left">
 
-- **🔭 Current Role**: Junior Developer at Corsult, focusing on innovative web solutions and collaborating with cross-functional teams to build scalable applications.
-- **🌱 Exploring**: Advanced motion graphics for web development and integrating blockchain APIs with frontend applications.
-- **👯 Seeking Collaboration**: Open source projects and dynamic web application development.
-- **🤔 Mission**: Helping others learn web development and spreading awareness about blockchain technology.
-- **💖 Community Involvement**: Running a charity foundation dedicated to supporting helpless people.
+<img align="left" width="154" src="https://raw.githubusercontent.com/toushik018/toushik018/main/assets/project-commerce.svg" alt="">
 
-<br />
+**Commerce admin**, 2025<br>
+The back office for an online shop: products, categories, orders, customers and coupons, with sales charts and separate roles for staff.<br>
+<sub>Next.js, TypeScript, Redux Toolkit, Recharts, Tailwind CSS</sub><br>
+[Code](https://github.com/toushik018/ecommerce-admin)
+
+<br clear="left">
+
+## Contributions
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/toushik018/toushik018/main/assets/years-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/toushik018/toushik018/main/assets/years-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/toushik018/toushik018/main/assets/years-dark.svg">
+  <img src="https://raw.githubusercontent.com/toushik018/toushik018/main/assets/years-light.svg" width="100%" alt="Contributions by year since 2023, drawn as rows of woven motifs. The figures are in the text below.">
+</picture>
+
+<!-- stats:start -->
+**2,553 contributions so far in 2026**, spread over 269 days. My longest unbroken run is 34 days, from 11 September to 14 October 2026. The total since 2020 is 4,166.
+<!-- stats:end -->
+
+Almost all of my work this year is in private repositories, so the code you can open here is only a small part of it.
+
+## What I work with
+
+<table>
+  <tr><td><b>Interface</b></td><td>TypeScript, React, Next.js, Tailwind CSS, Redux Toolkit, TanStack Query, Material UI</td></tr>
+  <tr><td><b>Motion</b></td><td>Framer Motion, GSAP</td></tr>
+  <tr><td><b>Server</b></td><td>Node.js, Express, Prisma, Mongoose, Zod</td></tr>
+  <tr><td><b>Data</b></td><td>PostgreSQL, MongoDB, Firebase</td></tr>
+  <tr><td><b>Payments</b></td><td>Stripe, PayPal, SSLCommerz</td></tr>
+</table>

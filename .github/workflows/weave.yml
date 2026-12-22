@@ -1,0 +1,33 @@
+name: Reweave profile
+
+on:
+  schedule:
+    - cron: "20 18 * * *" # 00:20 in Bangladesh
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weave
+
+jobs:
+  weave:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node scripts/build.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if anything changed
+        run: |
+          git add README.md assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Reweave contributions"
+          git push
