@@ -48,7 +48,7 @@ The back office for an online shop: products, categories, orders, customers and 
 </picture>
 
 <!-- stats:start -->
-**2,645 contributions so far in 2026**, spread over 275 days. My longest unbroken run is 34 days, from 11 September to 14 October 2026. The total since 2020 is 4,258.
+**2,657 contributions so far in 2026**, spread over 276 days. My longest unbroken run is 34 days, from 11 September to 14 October 2026. The total since 2020 is 4,270.
 <!-- stats:end -->
 
 Almost all of my work this year is in private repositories, so the code you can open here is only a small part of it.
